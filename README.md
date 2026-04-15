@@ -1,4 +1,5 @@
-##My Pendulum Project##
+# My Pendulum Project
+
 
 In this repository, I will try to simulate the movement of a simple pendulum in Python.
 
